@@ -1,19 +1,19 @@
 {
   "app": "app.mogu.planner",
-  "name": "0.5.0",
-  "notes": "Листы снизу и перестановка, тихие уведомления, «Без времени» в углу календаря",
+  "name": "0.5.1",
+  "notes": "Тема: светлая, тёмная или как в системе. Карта: «+» у ветки, панель внизу со «Свойствами»",
   "web": {
-    "code": 9,
+    "code": 10,
     "minNative": 2,
-    "url": "https://raw.githubusercontent.com/temirlan2994/mogu-releases/main/files/v0.5.0/mogu-web-9.html",
-    "size": 546527,
-    "sha256": "bcc049c639e45bbb9a34af1587e9aac7aadf172e035b56d1733e4babb219a8eb",
-    "sig": "h73cMUT4Au8dTnLqVoctfDjU70snkxzVORXptb2ZePB0KB3O8CahZSR/UYg4rTTQDwPuTpzmXLZmIZcQDyaHIar/RLEhlLZhqfvZmsFrrMjRPN+UOSp97uCDIIkFytvqw363s+RJ7y20mrv2DELah2IMY4cw4s3s6ApJp0jdHZeuMvIO/zQT49ZyHePzQkBkAdBQXuKtiZkhOjAUGfLurx2rxLNXx6fDDvfSqauXZzHToCtZrA12qCIklpqUpQY0AAr5fp1MujZ+wCKpZUE3LLCFg4bckVYzZ4rBU7zIH6JNTZdj/Fpxc/O9wCsxUq7QSJvMru3jR0bfu3fFtBH2kQ=="
+    "url": "https://raw.githubusercontent.com/temirlan2994/mogu-releases/main/files/v0.5.1/mogu-web-10.html",
+    "size": 559006,
+    "sha256": "be5917b39de2c67f81c7d02b22f83e7de1375baf7519129bb8966f209b4bf8ce",
+    "sig": "NQzfanCJ0CdPqb5DBHD/7VY72a6KLllKa6V6nok9bM0jmHwZmb+u6+PjGA+33yqbIDsm/jlyC6z3YJrIdHTR2ae5tSLjRKeWrsqTNnpexapmP4mXbO6SHEj2S17Ez/qwlZ87CYPKDRF3c8b87hF7Dr6mvWg5rGHikNQHOpDpZRECNlMWxeJtC+R976U95SC86y8AGKAeDkDXXg4HNWscTO305SiTQ/U6i5ffNPi6RxCFFh9/dnRdg8+HuNJSNL9P7Q9SpsC7RVHoOLifV9tUm/79FeDbpy9Fz7PBhnMiuJKlBr9pDahstNaMILJFSseBBxg3M+Au/w8vH1wYamMJKQ=="
   },
   "apk": {
-    "code": 2,
-    "url": "https://raw.githubusercontent.com/temirlan2994/mogu-releases/main/files/v0.5.0/mogU-0.5.0.apk",
-    "size": 362598,
-    "sha256": "1fe13bf61a752e533987d87769b349b21ae3f5d17e7ecbec616d815309cb8535"
+    "code": 3,
+    "url": "https://raw.githubusercontent.com/temirlan2994/mogu-releases/main/files/v0.5.1/mogU-0.5.1.apk",
+    "size": 366694,
+    "sha256": "df103abea7fcb0e26b45a163dfdaf9364949f5734714fc4b5a5460352d695533"
   }
 }
