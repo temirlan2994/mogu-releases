@@ -1,19 +1,19 @@
 {
   "app": "app.mogu.planner",
-  "name": "0.3.0",
-  "notes": "Списки, многодневные события, свободные ветки и выбор рамкой",
+  "name": "0.4.0",
+  "notes": "Листы, рамки и стиль веток на карте, новый календарь",
   "web": {
-    "code": 4,
+    "code": 5,
     "minNative": 2,
-    "url": "https://raw.githubusercontent.com/temirlan2994/mogu-releases/main/files/v0.3.0/mogu-web-4.html",
-    "size": 466770,
-    "sha256": "84af97162949f3bc04b63c920fd9ff7fea99a5fe9dc6185fc3f8357812fd42d1",
-    "sig": "UCh/I9RW3/wLagbf0ZMbiIhp9LJ0fwJ4vDac5MD7X/fy5utrbl03RdW+ifQuouX35iyPuMI+Y/OGWemQxnnFS56N0ZOfFuCmFj7JdiGTubwc3bleo5JTV79waB028dc/lHVvzrRI4Wuo52M5FtxS1w1FWeEBkesQOHGI4oX8wmkC9smQTcEcdw2kBxfMHnp1A7evP5HSSC8ikaeMOwPEH2cxHsNsG7Im/UPWqXvIZUgZ2bNnX0qgvojQyTJeJSTR2bBVFParPshXI44sFPOUzKF5Yml7twR44gH5oyGulo/JM7fehwosOxQNR2m4OfhdW22kPKXRX1R+gxMyW0K/mQ=="
+    "url": "https://raw.githubusercontent.com/temirlan2994/mogu-releases/main/files/v0.4.0/mogu-web-5.html",
+    "size": 516551,
+    "sha256": "e0099ba7b3b6febf1d945df8bd040358e6468ce6dcba88320094d9e489e8d649",
+    "sig": "eved2eVtVbuQergT8rGGqwPKtw8Bzb30lWdN1xFQQgsWt+ASnuLNvylDces/kUMQ6vjBFEbDPkmAhCUVDn6t1NQHI/4yzx8EjclIXB8P2rMlIhUdUN0VOPnKohcCrVHTl1XA2DfOEkvx0896dtqUExPq/sIYUXxuWUFrhD7ZMLZBNHAA79wI9vBjKFHg/fbbreLU+mtavuqp24CyGchxr32mZlHC59ARbQZ0s5CVzFnmXmToyy0OldAfbERLU7zsSZOF4wHB3yQCiE8O0pOvj1eYgBmlTsI+vd5mktCbZUojXUpcjQSvrSCxx+448hAI8rG2VDPKPXjL3fnkUj0vMg=="
   },
   "apk": {
     "code": 2,
-    "url": "https://raw.githubusercontent.com/temirlan2994/mogu-releases/main/files/v0.3.0/mogU-0.3.0.apk",
-    "size": 342118,
-    "sha256": "1391a823581bfbb0702ece8093960c9f0353dbb277a7832a2f35300b7fff41bf"
+    "url": "https://raw.githubusercontent.com/temirlan2994/mogu-releases/main/files/v0.4.0/mogU-0.4.0.apk",
+    "size": 354406,
+    "sha256": "69d2bb3b52f9c4c9aa1a71fa8d668fe98e47f027ae591566d1c8a7d586c5b1b5"
   }
 }
