@@ -1,19 +1,19 @@
 {
   "app": "app.mogu.planner",
-  "name": "0.4.3",
-  "notes": "Карта: кнопки-значки, клетки на фоне, двойное касание отдаляет",
+  "name": "0.5.0",
+  "notes": "Листы снизу и перестановка, тихие уведомления, «Без времени» в углу календаря",
   "web": {
-    "code": 8,
+    "code": 9,
     "minNative": 2,
-    "url": "https://raw.githubusercontent.com/temirlan2994/mogu-releases/main/files/v0.4.3/mogu-web-8.html",
-    "size": 524130,
-    "sha256": "99880aa99c60dc094db2366f4a2c558e219f7148bb7e819a5b2c92a03864c1bd",
-    "sig": "PeYQxLFgy2snZ8clJLPv+/FK65or6t8p8ERMzdEgb+sNcgxu96EO7NJ2YwHoW2+AKzHl89/cZiE2XisreeTM/+y4QnFf4Q9p7PUOCGDgnIxCF48JUIK/HGX3LZGKUv7pBJuizvcNO51+wjm2qD+iT6C3wkTggaFgz8AuvQrw/DvWXw5ycURu4xLntqqqN1WxDB/prbkLO1NY2G95Kq9qFInjrPeaGLkNvc1SNv8xsq0nyLcFUWp2czEY8bZzXUyRa2HRlcMPn28czUzShQkKdaOBbkJEx0pZreOTy8ZKiGtRJWHBj7gXRxUrxOzzkPDHRY4sNSDYouK2spXAkMbzSg=="
+    "url": "https://raw.githubusercontent.com/temirlan2994/mogu-releases/main/files/v0.5.0/mogu-web-9.html",
+    "size": 546527,
+    "sha256": "bcc049c639e45bbb9a34af1587e9aac7aadf172e035b56d1733e4babb219a8eb",
+    "sig": "h73cMUT4Au8dTnLqVoctfDjU70snkxzVORXptb2ZePB0KB3O8CahZSR/UYg4rTTQDwPuTpzmXLZmIZcQDyaHIar/RLEhlLZhqfvZmsFrrMjRPN+UOSp97uCDIIkFytvqw363s+RJ7y20mrv2DELah2IMY4cw4s3s6ApJp0jdHZeuMvIO/zQT49ZyHePzQkBkAdBQXuKtiZkhOjAUGfLurx2rxLNXx6fDDvfSqauXZzHToCtZrA12qCIklpqUpQY0AAr5fp1MujZ+wCKpZUE3LLCFg4bckVYzZ4rBU7zIH6JNTZdj/Fpxc/O9wCsxUq7QSJvMru3jR0bfu3fFtBH2kQ=="
   },
   "apk": {
     "code": 2,
-    "url": "https://raw.githubusercontent.com/temirlan2994/mogu-releases/main/files/v0.4.3/mogU-0.4.3.apk",
-    "size": 358502,
-    "sha256": "769268272a1c7b91e3af37946ee6a8a8589bfae2b5f4bad7f077dee194cf1295"
+    "url": "https://raw.githubusercontent.com/temirlan2994/mogu-releases/main/files/v0.5.0/mogU-0.5.0.apk",
+    "size": 362598,
+    "sha256": "1fe13bf61a752e533987d87769b349b21ae3f5d17e7ecbec616d815309cb8535"
   }
 }
