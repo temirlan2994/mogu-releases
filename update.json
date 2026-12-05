@@ -1,19 +1,19 @@
 {
   "app": "app.mogu.planner",
-  "name": "0.5.1",
-  "notes": "Тема: светлая, тёмная или как в системе. Карта: «+» у ветки, панель внизу со «Свойствами»",
+  "name": "0.5.2",
+  "notes": "Задача «от и до»: час по умолчанию, «с 14 до 17», рисование пальцем в календаре и на циферблате",
   "web": {
-    "code": 10,
+    "code": 11,
     "minNative": 2,
-    "url": "https://raw.githubusercontent.com/temirlan2994/mogu-releases/main/files/v0.5.1/mogu-web-10.html",
-    "size": 559006,
-    "sha256": "be5917b39de2c67f81c7d02b22f83e7de1375baf7519129bb8966f209b4bf8ce",
-    "sig": "NQzfanCJ0CdPqb5DBHD/7VY72a6KLllKa6V6nok9bM0jmHwZmb+u6+PjGA+33yqbIDsm/jlyC6z3YJrIdHTR2ae5tSLjRKeWrsqTNnpexapmP4mXbO6SHEj2S17Ez/qwlZ87CYPKDRF3c8b87hF7Dr6mvWg5rGHikNQHOpDpZRECNlMWxeJtC+R976U95SC86y8AGKAeDkDXXg4HNWscTO305SiTQ/U6i5ffNPi6RxCFFh9/dnRdg8+HuNJSNL9P7Q9SpsC7RVHoOLifV9tUm/79FeDbpy9Fz7PBhnMiuJKlBr9pDahstNaMILJFSseBBxg3M+Au/w8vH1wYamMJKQ=="
+    "url": "https://raw.githubusercontent.com/temirlan2994/mogu-releases/main/files/v0.5.2/mogu-web-11.html",
+    "size": 574313,
+    "sha256": "a1feb7692678a5c211eec0e2d1077538e1f42ace39f42c7e36e32d54190fcd84",
+    "sig": "iT9eUQB6Yq6LqV/9+Eod9YIFF0RIyrwyQXic42rth6h5wk1SEk22j+m1m1gOO3EYZi/xj5KhFyZfyhDfUXIcE5FOLgkwI/5tWP/feRElkzVfndtANlGa5zCJilN2ZI0phs8ZViXkAOH3UTdjeE7WSIP9Fn2eikMhiQg83X7UfhslmrpbxV6I6IBnJElO1TQwJ/6isKnHNPHNBjqkgWAKS4XHep/FxTHUhAlj3S0vVm6G2pEYFHvGkGIvRzij/xHvNWVe7dhJkBT4orhW/PSUbV55zWl8G0f1SoVihzPkefdkPIKI77WvH4sXoY7tCLMR3iySzP6ji/y/TOuCGmnZgA=="
   },
   "apk": {
     "code": 3,
-    "url": "https://raw.githubusercontent.com/temirlan2994/mogu-releases/main/files/v0.5.1/mogU-0.5.1.apk",
-    "size": 366694,
-    "sha256": "df103abea7fcb0e26b45a163dfdaf9364949f5734714fc4b5a5460352d695533"
+    "url": "https://raw.githubusercontent.com/temirlan2994/mogu-releases/main/files/v0.5.2/mogU-0.5.2.apk",
+    "size": 370790,
+    "sha256": "afabde26dc7fd6c7d9add56f36fa00a71ccc316e07d58d03319be067d9783ed7"
   }
 }
