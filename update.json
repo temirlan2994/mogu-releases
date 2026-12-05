@@ -1,19 +1,19 @@
 {
   "app": "app.mogu.planner",
-  "name": "0.4.2",
-  "notes": "Листы, рамки и стиль веток на карте, новый календарь",
+  "name": "0.4.3",
+  "notes": "Карта: кнопки-значки, клетки на фоне, двойное касание отдаляет",
   "web": {
-    "code": 7,
+    "code": 8,
     "minNative": 2,
-    "url": "https://raw.githubusercontent.com/temirlan2994/mogu-releases/main/files/v0.4.2/mogu-web-7.html",
-    "size": 517454,
-    "sha256": "a17095ecd7134ae435a479ce99d98234ca9d2a17adc55788f7eef2b9ae954ef4",
-    "sig": "LU2BDadPWkF9ZClM92YktBzT0ikvN0FrAuHTNtK/MQpV9i8Bx+0WmL1ybB/emDthas1ujjzd2kBkszyWsFAC73ro19T4ngIIjBv1z9yCG47VJ51IMglGqCpkwdOlzTu9oPfcbkDd63BNaV1+sBlurdKY7QXshZjRFTpxYRjOJWAk3jFKbAJHfZ05J5h1EOzBPia4/JPIHaI97ISKOcAK52ub7n4x9sb3haPGkP8B4xcdR2D640c8pBb8MX/idwcUHKzqEpHYnPOS2Z0hWkThfIkCR3VJoHQCk/Wq1p2rBcmHCv5d11NwpeV8DLJ9JOxVkSg/DK3g79xKq8X110Imiw=="
+    "url": "https://raw.githubusercontent.com/temirlan2994/mogu-releases/main/files/v0.4.3/mogu-web-8.html",
+    "size": 524130,
+    "sha256": "99880aa99c60dc094db2366f4a2c558e219f7148bb7e819a5b2c92a03864c1bd",
+    "sig": "PeYQxLFgy2snZ8clJLPv+/FK65or6t8p8ERMzdEgb+sNcgxu96EO7NJ2YwHoW2+AKzHl89/cZiE2XisreeTM/+y4QnFf4Q9p7PUOCGDgnIxCF48JUIK/HGX3LZGKUv7pBJuizvcNO51+wjm2qD+iT6C3wkTggaFgz8AuvQrw/DvWXw5ycURu4xLntqqqN1WxDB/prbkLO1NY2G95Kq9qFInjrPeaGLkNvc1SNv8xsq0nyLcFUWp2czEY8bZzXUyRa2HRlcMPn28czUzShQkKdaOBbkJEx0pZreOTy8ZKiGtRJWHBj7gXRxUrxOzzkPDHRY4sNSDYouK2spXAkMbzSg=="
   },
   "apk": {
     "code": 2,
-    "url": "https://raw.githubusercontent.com/temirlan2994/mogu-releases/main/files/v0.4.2/mogU-0.4.2.apk",
-    "size": 354406,
-    "sha256": "7eadbf5cfb2944a42f3b0ceec2f5722a935759625ce2c866ce9e7f9c8dcb90e3"
+    "url": "https://raw.githubusercontent.com/temirlan2994/mogu-releases/main/files/v0.4.3/mogU-0.4.3.apk",
+    "size": 358502,
+    "sha256": "769268272a1c7b91e3af37946ee6a8a8589bfae2b5f4bad7f077dee194cf1295"
   }
 }
