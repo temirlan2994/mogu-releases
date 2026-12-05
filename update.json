@@ -1,19 +1,19 @@
 {
   "app": "app.mogu.planner",
-  "name": "0.2.0",
-  "notes": "Обновления теперь ставятся из настроек одной кнопкой",
+  "name": "0.2.1",
+  "notes": "Проверка: обновление из настроек работает",
   "web": {
-    "code": 2,
+    "code": 3,
     "minNative": 2,
-    "url": "https://raw.githubusercontent.com/temirlan2994/mogu-releases/main/files/v0.2.0/mogu-web-2.html",
-    "size": 380096,
-    "sha256": "d9984ee39465d9a4c78defa6279e6907ce39b94e2a8c1c595c5c4a9664769569",
-    "sig": "GC13p1dqcCNTFDFxXBan8Z9YApWfa6XxYkRSRzds2WF9kyurQuBfT+JfOBYvg24AVU146f9IgOx1vW8npYMBTEYHKuBhK0tJcG8ui7mNTiqP2zDXQ62BqiYowuq3LGju4Svmf8mmLZcuDCXxlPxCkN2EydA7vR9Dj8iLyrlx/Z0uAf7EpTlVg62bvY8TNxqbYp/wtPGCEnT4Vv4RCr6OkAHorGycuX+X3q1kkvX42tuS8Lkjbk37qQf+yrVZ+JmSF0bPqq2nLr2AwAHELeQnYCur1hdgalhDarfhPwoVjvulK72JL5QGQlrmkJ5yFhZsIzZHgKCA9zr8gqvwfmNt/g=="
+    "url": "https://raw.githubusercontent.com/temirlan2994/mogu-releases/main/files/v0.2.1/mogu-web-3.html",
+    "size": 380075,
+    "sha256": "b767f0b655a914d7dc5a1c47086428a323c0ce2284b9dba03baf980620ae78f9",
+    "sig": "NWHxtBjlel79oyILGxaD2NbURyn2BAeo8zPuXSEeNBIGSSrV6ex5bryxxkfuhhtU+undRdFp7arYDvvlK2fR6VrLl70gWvnZrXRAO08kyAJg5Tm1rc0BcAN37U0Oke3IBBRffmbfqeR3wUDiEP+NL4I0i9lwkDu6nT43Et/bBIpW1x8m3Ulh6cy9vu/zcYUfTH3IAPySuGR06/Yu95YNjz8cu6cmnwGW6D6+NEEwBXwbkLD1ltldKRsBQEB7qn3Y8EqXOqt8vdRkuAYznupo3UdYgfpglJykmbUEN4zmaIzukaTTizilSs+8hoQoGHRasPgwBf9KClGGUF3Eirtfzg=="
   },
   "apk": {
     "code": 2,
-    "url": "https://raw.githubusercontent.com/temirlan2994/mogu-releases/main/files/v0.2.0/mogU-0.2.0.apk",
+    "url": "https://raw.githubusercontent.com/temirlan2994/mogu-releases/main/files/v0.2.1/mogU-0.2.1.apk",
     "size": 317542,
-    "sha256": "49fd01c714b2f69a91cb999e69612583bdd627d648d2f4ff693828e7802ebe83"
+    "sha256": "e104d513aa84efd99396d8de0cc5558a792803fcae9c485510b234fe7ff94a8f"
   }
 }
