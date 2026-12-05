@@ -1,19 +1,19 @@
 {
   "app": "app.mogu.planner",
-  "name": "0.5.2",
-  "notes": "Задача «от и до»: час по умолчанию, «с 14 до 17», рисование пальцем в календаре и на циферблате",
+  "name": "0.5.3",
+  "notes": "Кнопка «Дата» с окном «Когда», флажки важности, описание под веткой, размеры текста числами, 14 цветов, «Добавить задачу» в «Сегодня»",
   "web": {
-    "code": 11,
+    "code": 12,
     "minNative": 2,
-    "url": "https://raw.githubusercontent.com/temirlan2994/mogu-releases/main/files/v0.5.2/mogu-web-11.html",
-    "size": 574313,
-    "sha256": "a1feb7692678a5c211eec0e2d1077538e1f42ace39f42c7e36e32d54190fcd84",
-    "sig": "iT9eUQB6Yq6LqV/9+Eod9YIFF0RIyrwyQXic42rth6h5wk1SEk22j+m1m1gOO3EYZi/xj5KhFyZfyhDfUXIcE5FOLgkwI/5tWP/feRElkzVfndtANlGa5zCJilN2ZI0phs8ZViXkAOH3UTdjeE7WSIP9Fn2eikMhiQg83X7UfhslmrpbxV6I6IBnJElO1TQwJ/6isKnHNPHNBjqkgWAKS4XHep/FxTHUhAlj3S0vVm6G2pEYFHvGkGIvRzij/xHvNWVe7dhJkBT4orhW/PSUbV55zWl8G0f1SoVihzPkefdkPIKI77WvH4sXoY7tCLMR3iySzP6ji/y/TOuCGmnZgA=="
+    "url": "https://raw.githubusercontent.com/temirlan2994/mogu-releases/main/files/v0.5.3/mogu-web-12.html",
+    "size": 583583,
+    "sha256": "83a4ce92b1f5902c9c348ac3a8598c1da65b331eef8cb854685be00269c400d3",
+    "sig": "QzjgO50rpHtXEZj9/PQJWCNhDD7aZJGoaeEgrGCCnEMCoU1Ad8SWO7YS/H5CiBwVJrzT7g+pZcy8F569RWoNILB0u7iu/UijtPAtJHxZoE78jiQw3ZuHqL+s0rpC8Eu0oaUcx2juUxcXhscAI8d2u0ss2rfc+c4Ee1lJG+QUL40Cbu8MhP6jQE571yJwvM2yfcxXj3jh/oTAH4W3QJEofHm22bs3QRZnLN2SI0CpD7mh3YBAQeZcYl8vYCxyy/GyWMBl5a7qgID6YWDeHp3kiVAndN84nXkEILHB5VahSlcwOM59OXNCaIirYn53de+Q44QsMHDPkgb0uGij9GC+Ww=="
   },
   "apk": {
     "code": 3,
-    "url": "https://raw.githubusercontent.com/temirlan2994/mogu-releases/main/files/v0.5.2/mogU-0.5.2.apk",
-    "size": 370790,
-    "sha256": "afabde26dc7fd6c7d9add56f36fa00a71ccc316e07d58d03319be067d9783ed7"
+    "url": "https://raw.githubusercontent.com/temirlan2994/mogu-releases/main/files/v0.5.3/mogU-0.5.3.apk",
+    "size": 374886,
+    "sha256": "628c6bb9ac760ee7d2dc17aae9438d936a5c13ea9e8beb13000c247da90aea73"
   }
 }
