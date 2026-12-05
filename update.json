@@ -1,19 +1,19 @@
 {
   "app": "app.mogu.planner",
-  "name": "0.2.1",
-  "notes": "Проверка: обновление из настроек работает",
+  "name": "0.3.0",
+  "notes": "Списки, многодневные события, свободные ветки и выбор рамкой",
   "web": {
-    "code": 3,
+    "code": 4,
     "minNative": 2,
-    "url": "https://raw.githubusercontent.com/temirlan2994/mogu-releases/main/files/v0.2.1/mogu-web-3.html",
-    "size": 380075,
-    "sha256": "b767f0b655a914d7dc5a1c47086428a323c0ce2284b9dba03baf980620ae78f9",
-    "sig": "NWHxtBjlel79oyILGxaD2NbURyn2BAeo8zPuXSEeNBIGSSrV6ex5bryxxkfuhhtU+undRdFp7arYDvvlK2fR6VrLl70gWvnZrXRAO08kyAJg5Tm1rc0BcAN37U0Oke3IBBRffmbfqeR3wUDiEP+NL4I0i9lwkDu6nT43Et/bBIpW1x8m3Ulh6cy9vu/zcYUfTH3IAPySuGR06/Yu95YNjz8cu6cmnwGW6D6+NEEwBXwbkLD1ltldKRsBQEB7qn3Y8EqXOqt8vdRkuAYznupo3UdYgfpglJykmbUEN4zmaIzukaTTizilSs+8hoQoGHRasPgwBf9KClGGUF3Eirtfzg=="
+    "url": "https://raw.githubusercontent.com/temirlan2994/mogu-releases/main/files/v0.3.0/mogu-web-4.html",
+    "size": 466770,
+    "sha256": "84af97162949f3bc04b63c920fd9ff7fea99a5fe9dc6185fc3f8357812fd42d1",
+    "sig": "UCh/I9RW3/wLagbf0ZMbiIhp9LJ0fwJ4vDac5MD7X/fy5utrbl03RdW+ifQuouX35iyPuMI+Y/OGWemQxnnFS56N0ZOfFuCmFj7JdiGTubwc3bleo5JTV79waB028dc/lHVvzrRI4Wuo52M5FtxS1w1FWeEBkesQOHGI4oX8wmkC9smQTcEcdw2kBxfMHnp1A7evP5HSSC8ikaeMOwPEH2cxHsNsG7Im/UPWqXvIZUgZ2bNnX0qgvojQyTJeJSTR2bBVFParPshXI44sFPOUzKF5Yml7twR44gH5oyGulo/JM7fehwosOxQNR2m4OfhdW22kPKXRX1R+gxMyW0K/mQ=="
   },
   "apk": {
     "code": 2,
-    "url": "https://raw.githubusercontent.com/temirlan2994/mogu-releases/main/files/v0.2.1/mogU-0.2.1.apk",
-    "size": 317542,
-    "sha256": "e104d513aa84efd99396d8de0cc5558a792803fcae9c485510b234fe7ff94a8f"
+    "url": "https://raw.githubusercontent.com/temirlan2994/mogu-releases/main/files/v0.3.0/mogU-0.3.0.apk",
+    "size": 342118,
+    "sha256": "1391a823581bfbb0702ece8093960c9f0353dbb277a7832a2f35300b7fff41bf"
   }
 }
