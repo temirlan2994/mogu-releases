@@ -1,19 +1,19 @@
 {
   "app": "app.mogu.planner",
-  "name": "0.6.0",
-  "notes": "Задача — только если отмечена; подзадачи — подветки; «Когда»: несколько дней и крутилка; фигуры и один ряд цветов; календарь и циферблат аккуратнее",
+  "name": "0.6.1",
+  "notes": "Флажок важности красит кружок задачи — в списках, на доске, на карте, в календаре и под циферблатом",
   "web": {
-    "code": 14,
+    "code": 15,
     "minNative": 2,
-    "url": "https://raw.githubusercontent.com/temirlan2994/mogu-releases/main/files/v0.6.0/mogu-web-14.html",
-    "size": 611011,
-    "sha256": "646d63d4b7cd8868ec3e442a1d07656c89133bef17ba81797c9d118f41cbb7f5",
-    "sig": "lJ+2YthSIL3W3yYNQLiSeMXYUdngf7YuTIBafhoGtuos7mdSJtwOMp4mjlvA/4HGwotoPQXC8XCPaYgxD1uXv6NDZ2Vem3/kG2L+jEG42PY726b+wAbVUL9cKj6NTS8Dzmr/3Dg9lR+LZmnF6o+RC3t88HbhxgG+YtEan6Sqr30MDst1wlatxYBsgQrf1ykg7ITDSxd7E3+KqttLQ2R6DkMMe+aJMSRfb64TZehzOBy9a9+6W2UoHvosrc6jLug9h/0unp46lYxnTVzshLoijvAhGHRazQZEeACWDcfpaMFjHf9a/x/W/ZT7BHQuaTtsgTSn0+ZFS3k5S5nJ4oVmng=="
+    "url": "https://raw.githubusercontent.com/temirlan2994/mogu-releases/main/files/v0.6.1/mogu-web-15.html",
+    "size": 614241,
+    "sha256": "c30c765e5c0a3277195b9cfa70637f1031383c2efc4a350fe73714a34132ea11",
+    "sig": "KUSz4XO8bxQsgL/6PVXT1x332hz+zWu8c4oZxzh6n63L7y8Ehl6Kza7qSnzTk6W8Lpf+Nvx31scuJIqS9+8IUoSiDSgtKgRVoJE+elgcfSff2CyvLm/rNbqMyJxy64Xzr0tra8gfmxrl8fcXLnAH8L9ZU24kD2rDtIs5Zv1WPaESLNkOaF4HuARUfApshyqEXqGZybxtx4VkmbEoA8lyGjlVCivywl5CDvEZwxiSuvoHCz5OpbqMurXLeumvZEMPDIg4/B+ANmXRxarNuqihXMhvfPSdEQjjVTMCYiudAdr9W7hNg0Acfiy3y2kFHh3tcO+lV+Ad64C2uWfE3jETDQ=="
   },
   "apk": {
     "code": 3,
-    "url": "https://raw.githubusercontent.com/temirlan2994/mogu-releases/main/files/v0.6.0/mogU-0.6.0.apk",
+    "url": "https://raw.githubusercontent.com/temirlan2994/mogu-releases/main/files/v0.6.1/mogU-0.6.1.apk",
     "size": 383078,
-    "sha256": "dd6f79967f8bbda975f49805e8ec19ad1c19b31cb3cafd7f35c2838299ae3fe8"
+    "sha256": "3fac106f7c317b43cc2c869bd9c0c711482f34ad7c3b38e75b74914c0e4d081d"
   }
 }

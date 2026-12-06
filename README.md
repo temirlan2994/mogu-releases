@@ -5,7 +5,7 @@
 
 ## Первая установка
 
-Скачайте на телефон [mog U 0.6.0](https://raw.githubusercontent.com/temirlan2994/mogu-releases/main/files/v0.6.0/mogU-0.6.0.apk) и установите.
+Скачайте на телефон [mog U 0.6.1](https://raw.githubusercontent.com/temirlan2994/mogu-releases/main/files/v0.6.1/mogU-0.6.1.apk) и установите.
 
 ## Обновление
 
