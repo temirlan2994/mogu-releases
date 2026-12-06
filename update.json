@@ -1,19 +1,19 @@
 {
   "app": "app.mogu.planner",
-  "name": "0.6.2",
-  "notes": "Касание по ветке больше не создаёт новую; при листании календаря рядом едет соседняя неделя — та же сетка, бледнее",
+  "name": "0.6.3",
+  "notes": "Месяц листается вверх-вниз сплошной лентой недель; свайп вбок по месяцу — к неделе или году",
   "web": {
-    "code": 16,
+    "code": 17,
     "minNative": 2,
-    "url": "https://raw.githubusercontent.com/temirlan2994/mogu-releases/main/files/v0.6.2/mogu-web-16.html",
-    "size": 620821,
-    "sha256": "2bb9828d4465301721789c2a1b56c2deebbcb515b52a698ece528ee6d11930a0",
-    "sig": "DmVUoMwisri3cExmJiWLIlH7y/eWjV/HiFqdsmGYr7HkEyfTgGuEsIJCMVA1mC2qmKFtJFybCfVSaBH3+m0dUP09oOK5q9BS8Lku/SVn1vSEPotPKfWGLhktbNq5tZs1wpjHdEGyCddZShyNNJe1kRGUrv5dvHo2Y6yuF6XlkTpurYajGySX8o9CB366qIxPVjpALf9z9z/63wvnXcE49KYfi2bn//zIQjBK4THBBzVPwUtuhiB1Pa4qsHLJsJ5O53x//hLfFNDQye4OaZR99oxjFDfZpe5AFNQb9kLZGtB7fqMWbBuzP9AeBo6zITnuttI05ntjI4NXltamglA17g=="
+    "url": "https://raw.githubusercontent.com/temirlan2994/mogu-releases/main/files/v0.6.3/mogu-web-17.html",
+    "size": 627887,
+    "sha256": "7aa2aac9d8f15ed82d9fe4306209dacb4cde0a189478bf34dd7c81cb76ae97e5",
+    "sig": "YqDQzd1z/NGMrD6rliW3AVH3t/MYL3jyGO9QPFQ0Ofv7VWUcBoRJsSDZon+VJ2dn5MJYHHsSLmYFLA5LkycrzRLB6swyVKDkTS7u1P3oV/8nJBFMirDfjTx7LZQ4SdD7qr+ZcLmgJZ4Wh5cHZsgelTgpIg8zqMeEk1QjHFuxSUpExbv3StGPfctcgmlT4shiDJfzgWLL17Dpet45CLK1xrLPdLpYLIhsxYUT152b+8CHBP2Oc9o9/JBB2bIyFr7Vv/fuaS+6IAr48LRTEiyxqIoC+eSYddJRmPAPNR+KqWIConBFGw/pm5d2H3iIChtEBSXKJJhrh51hbXnZ7ufq+A=="
   },
   "apk": {
     "code": 3,
-    "url": "https://raw.githubusercontent.com/temirlan2994/mogu-releases/main/files/v0.6.2/mogU-0.6.2.apk",
-    "size": 383078,
-    "sha256": "9305ab69d372b24a0fbc96e06c6bf156938e4d521da1cd8708816961c68b34fc"
+    "url": "https://raw.githubusercontent.com/temirlan2994/mogu-releases/main/files/v0.6.3/mogU-0.6.3.apk",
+    "size": 387174,
+    "sha256": "d04fa2baf4f9d652c0f429d40d854ff58c06a34944759fc14b9524a91cb2224c"
   }
 }
