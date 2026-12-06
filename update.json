@@ -1,19 +1,19 @@
 {
   "app": "app.mogu.planner",
-  "name": "0.6.3",
-  "notes": "Месяц листается вверх-вниз сплошной лентой недель; свайп вбок по месяцу — к неделе или году",
+  "name": "0.6.4",
+  "notes": "Переключатель видов календаря — внизу, под большим пальцем",
   "web": {
-    "code": 17,
+    "code": 18,
     "minNative": 2,
-    "url": "https://raw.githubusercontent.com/temirlan2994/mogu-releases/main/files/v0.6.3/mogu-web-17.html",
-    "size": 627887,
-    "sha256": "7aa2aac9d8f15ed82d9fe4306209dacb4cde0a189478bf34dd7c81cb76ae97e5",
-    "sig": "YqDQzd1z/NGMrD6rliW3AVH3t/MYL3jyGO9QPFQ0Ofv7VWUcBoRJsSDZon+VJ2dn5MJYHHsSLmYFLA5LkycrzRLB6swyVKDkTS7u1P3oV/8nJBFMirDfjTx7LZQ4SdD7qr+ZcLmgJZ4Wh5cHZsgelTgpIg8zqMeEk1QjHFuxSUpExbv3StGPfctcgmlT4shiDJfzgWLL17Dpet45CLK1xrLPdLpYLIhsxYUT152b+8CHBP2Oc9o9/JBB2bIyFr7Vv/fuaS+6IAr48LRTEiyxqIoC+eSYddJRmPAPNR+KqWIConBFGw/pm5d2H3iIChtEBSXKJJhrh51hbXnZ7ufq+A=="
+    "url": "https://raw.githubusercontent.com/temirlan2994/mogu-releases/main/files/v0.6.4/mogu-web-18.html",
+    "size": 629140,
+    "sha256": "fa7bdeccc87bb19c5c523f26720500b156d4a054fe0ce2fed0a61f12648edbd8",
+    "sig": "YxeLUZbmsDdr7KFX6vc24AunGekJC+Sq2WP6eV7+YHS8T3jmGULR2es/hzGyxHs8LZ9y79EFGxWKkcz2bVPmafH0iCk6ALmCMABEuo2XEhEjVKOnJ4vMdl096R0iuMcRBYFCM5bPGmnjdVht94LjjQrZioB1WgtxQf3ZwmMnQtIs54GC4qK2td6wlne734o3kP5n8q54vvXD1mepPF0QtziWnr8n+wvC33rsQuNRdOCU+3uTLGVgbaQ8AHxKHVOKe8/Njyxo6U9ts2FLoEWJ+gpTGCeZFpvrXqqCFkvaU0ykeTxNbdOak/vCmiSoESDlMdjFiZZ9c4wfxMheDPIgoA=="
   },
   "apk": {
     "code": 3,
-    "url": "https://raw.githubusercontent.com/temirlan2994/mogu-releases/main/files/v0.6.3/mogU-0.6.3.apk",
+    "url": "https://raw.githubusercontent.com/temirlan2994/mogu-releases/main/files/v0.6.4/mogU-0.6.4.apk",
     "size": 387174,
-    "sha256": "d04fa2baf4f9d652c0f429d40d854ff58c06a34944759fc14b9524a91cb2224c"
+    "sha256": "9f54e9d3e28726bcdc986d54587b5452e45cb185a2dd75bb59151b67f7a36571"
   }
 }
