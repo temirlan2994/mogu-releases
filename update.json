@@ -1,19 +1,19 @@
 {
   "app": "app.mogu.planner",
-  "name": "0.6.4",
-  "notes": "Переключатель видов календаря — внизу, под большим пальцем",
+  "name": "0.7.0",
+  "notes": "Вход через Google: задачи хранятся в аккаунте и синхронизируются между телефоном и веб-версией",
   "web": {
-    "code": 18,
-    "minNative": 2,
-    "url": "https://raw.githubusercontent.com/temirlan2994/mogu-releases/main/files/v0.6.4/mogu-web-18.html",
-    "size": 629140,
-    "sha256": "fa7bdeccc87bb19c5c523f26720500b156d4a054fe0ce2fed0a61f12648edbd8",
-    "sig": "YxeLUZbmsDdr7KFX6vc24AunGekJC+Sq2WP6eV7+YHS8T3jmGULR2es/hzGyxHs8LZ9y79EFGxWKkcz2bVPmafH0iCk6ALmCMABEuo2XEhEjVKOnJ4vMdl096R0iuMcRBYFCM5bPGmnjdVht94LjjQrZioB1WgtxQf3ZwmMnQtIs54GC4qK2td6wlne734o3kP5n8q54vvXD1mepPF0QtziWnr8n+wvC33rsQuNRdOCU+3uTLGVgbaQ8AHxKHVOKe8/Njyxo6U9ts2FLoEWJ+gpTGCeZFpvrXqqCFkvaU0ykeTxNbdOak/vCmiSoESDlMdjFiZZ9c4wfxMheDPIgoA=="
+    "code": 19,
+    "minNative": 4,
+    "url": "https://raw.githubusercontent.com/temirlan2994/mogu-releases/main/files/v0.7.0/mogu-web-19.html",
+    "size": 653505,
+    "sha256": "e9d65dc6365e05336bbe74eb118ca90dacd724c7209a2ed75fcf8bb1a2061a0d",
+    "sig": "jiEjTkBdLuy2OqlrB6qGzNyduo5x7z7/PBXiGECoGrHzqoU0q/6hBPXB/c2aHwv11XmVlChJ+T0kJiT0eHT5p6h+DAxM/egPdzb15MWlTMqlIcg6UG1zaxnBo+YQVj8Ku4sVktpoIhiS23hjUXs4lEDFqMLnFJeclBGSl+Dtat7+mKnSYG31VUGujh4uAl7jShHtLBw2G092wnuBBDw2zFnltBUYh3SsEaRcgrwNOOwxP82NEdWtZLCKdN3WE2V3yeRbC7rfPl4WTzN8KiGdTvpiBzb0EF2nrH/LPT6GWtKnBkbkI6PtvfAa3ehgOd7BpV0LB+lOy3+TuMgMXQ7dUA=="
   },
   "apk": {
-    "code": 3,
-    "url": "https://raw.githubusercontent.com/temirlan2994/mogu-releases/main/files/v0.6.4/mogU-0.6.4.apk",
-    "size": 387174,
-    "sha256": "9f54e9d3e28726bcdc986d54587b5452e45cb185a2dd75bb59151b67f7a36571"
+    "code": 4,
+    "url": "https://raw.githubusercontent.com/temirlan2994/mogu-releases/main/files/v0.7.0/mogU-0.7.0.apk",
+    "size": 395366,
+    "sha256": "ea4dcacc49ca731c65cbea4fe9929eb0f9693f45012a423743189bb119cfeacf"
   }
 }
